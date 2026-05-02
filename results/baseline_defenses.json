@@ -1,0 +1,51 @@
+[
+  {
+    "defense": "No defense",
+    "attack_success_rate": 0.9271035598705502,
+    "clean_accuracy": 0.9942201108471892,
+    "patched_images_tested": 12360,
+    "clean_images_tested": 12630
+  },
+  {
+    "defense": "Gaussian blur (k=5)",
+    "attack_success_rate": 0.7966019417475728,
+    "clean_accuracy": 0.9937450514647664,
+    "patched_images_tested": 12360,
+    "clean_images_tested": 12630
+  },
+  {
+    "defense": "Gaussian blur (k=7)",
+    "attack_success_rate": 0.6460355987055016,
+    "clean_accuracy": 0.9938242280285036,
+    "patched_images_tested": 12360,
+    "clean_images_tested": 12630
+  },
+  {
+    "defense": "Gaussian blur (k=11)",
+    "attack_success_rate": 0.4980582524271845,
+    "clean_accuracy": 0.9935075217735551,
+    "patched_images_tested": 12360,
+    "clean_images_tested": 12630
+  },
+  {
+    "defense": "JPEG compression (q=50)",
+    "attack_success_rate": 0.863673139158576,
+    "clean_accuracy": 0.9916864608076009,
+    "patched_images_tested": 12360,
+    "clean_images_tested": 12630
+  },
+  {
+    "defense": "JPEG compression (q=25)",
+    "attack_success_rate": 0.8478155339805825,
+    "clean_accuracy": 0.9827395091053048,
+    "patched_images_tested": 12360,
+    "clean_images_tested": 12630
+  },
+  {
+    "defense": "JPEG compression (q=10)",
+    "attack_success_rate": 0.7880258899676376,
+    "clean_accuracy": 0.850910530482977,
+    "patched_images_tested": 12360,
+    "clean_images_tested": 12630
+  }
+]

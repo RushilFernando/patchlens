@@ -1,0 +1,24 @@
+[
+  {
+    "successful_attacks": 455,
+    "recovery": 0.5868131868131868,
+    "still_fooled": 0.006593406593406593,
+    "new_error": 0.4065934065934066,
+    "detector_misses": 0,
+    "mean_iou": 0.6721770482024426,
+    "iou_samples": 455,
+    "method": "telea",
+    "mask_source": "detector"
+  },
+  {
+    "successful_attacks": 454,
+    "recovery": 0.5110132158590308,
+    "still_fooled": 0.011013215859030838,
+    "new_error": 0.4779735682819383,
+    "detector_misses": 0,
+    "mean_iou": 0.6711148017550457,
+    "iou_samples": 454,
+    "method": "lora",
+    "mask_source": "detector"
+  }
+]

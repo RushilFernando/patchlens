@@ -1,0 +1,34 @@
+[
+  {
+    "successful_attacks": 140,
+    "recovery": 0.6,
+    "still_fooled": 0.007142857142857143,
+    "new_error": 0.39285714285714285,
+    "method": "diffusion_classcond",
+    "dilation_px": 5
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.45985401459854014,
+    "still_fooled": 0.058394160583941604,
+    "new_error": 0.48175182481751827,
+    "method": "diffusion_classcond",
+    "dilation_px": 10
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.41605839416058393,
+    "still_fooled": 0.0364963503649635,
+    "new_error": 0.5474452554744526,
+    "method": "diffusion_classcond",
+    "dilation_px": 15
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.3357664233576642,
+    "still_fooled": 0.08759124087591241,
+    "new_error": 0.5766423357664233,
+    "method": "diffusion_classcond",
+    "dilation_px": 20
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "successful_attacks": 455,
+    "recovery": 0.7296703296703296,
+    "still_fooled": 0.0,
+    "new_error": 0.2703296703296703,
+    "method": "telea",
+    "dilation_px": 5
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.6593406593406593,
+    "still_fooled": 0.002197802197802198,
+    "new_error": 0.3384615384615385,
+    "method": "telea",
+    "dilation_px": 10
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.5252747252747253,
+    "still_fooled": 0.002197802197802198,
+    "new_error": 0.4725274725274725,
+    "method": "telea",
+    "dilation_px": 15
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.44395604395604393,
+    "still_fooled": 0.0,
+    "new_error": 0.5560439560439561,
+    "method": "telea",
+    "dilation_px": 20
+  },
+  {
+    "successful_attacks": 454,
+    "recovery": 0.6013215859030837,
+    "still_fooled": 0.039647577092511016,
+    "new_error": 0.3590308370044053,
+    "method": "diffusion",
+    "dilation_px": 5
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.4901098901098901,
+    "still_fooled": 0.07252747252747253,
+    "new_error": 0.43736263736263736,
+    "method": "diffusion",
+    "dilation_px": 10
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.3868131868131868,
+    "still_fooled": 0.13626373626373625,
+    "new_error": 0.47692307692307695,
+    "method": "diffusion",
+    "dilation_px": 15
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.2989010989010989,
+    "still_fooled": 0.210989010989011,
+    "new_error": 0.4901098901098901,
+    "method": "diffusion",
+    "dilation_px": 20
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.6043956043956044,
+    "still_fooled": 0.013186813186813187,
+    "new_error": 0.3824175824175824,
+    "method": "diffusion_classcond",
+    "dilation_px": 5
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.5098901098901099,
+    "still_fooled": 0.03076923076923077,
+    "new_error": 0.4593406593406593,
+    "method": "diffusion_classcond",
+    "dilation_px": 10
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.432967032967033,
+    "still_fooled": 0.046153846153846156,
+    "new_error": 0.5208791208791209,
+    "method": "diffusion_classcond",
+    "dilation_px": 15
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.3516483516483517,
+    "still_fooled": 0.07032967032967033,
+    "new_error": 0.578021978021978,
+    "method": "diffusion_classcond",
+    "dilation_px": 20
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.5142857142857142,
+    "still_fooled": 0.024175824175824177,
+    "new_error": 0.46153846153846156,
+    "method": "diffusion_controlnet",
+    "dilation_px": 5
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.4307692307692308,
+    "still_fooled": 0.04835164835164835,
+    "new_error": 0.5208791208791209,
+    "method": "diffusion_controlnet",
+    "dilation_px": 10
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.34725274725274724,
+    "still_fooled": 0.06813186813186813,
+    "new_error": 0.5846153846153846,
+    "method": "diffusion_controlnet",
+    "dilation_px": 15
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.25274725274725274,
+    "still_fooled": 0.0945054945054945,
+    "new_error": 0.6527472527472528,
+    "method": "diffusion_controlnet",
+    "dilation_px": 20
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.676923076923077,
+    "still_fooled": 0.002197802197802198,
+    "new_error": 0.3208791208791209,
+    "method": "diffusion_lora",
+    "dilation_px": 5
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.6021978021978022,
+    "still_fooled": 0.002197802197802198,
+    "new_error": 0.3956043956043956,
+    "method": "diffusion_lora",
+    "dilation_px": 10
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.45714285714285713,
+    "still_fooled": 0.006593406593406593,
+    "new_error": 0.5362637362637362,
+    "method": "diffusion_lora",
+    "dilation_px": 15
+  },
+  {
+    "successful_attacks": 455,
+    "recovery": 0.378021978021978,
+    "still_fooled": 0.008791208791208791,
+    "new_error": 0.6131868131868132,
+    "method": "diffusion_lora",
+    "dilation_px": 20
+  }
+]

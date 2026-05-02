@@ -1,0 +1,50 @@
+[
+  {
+    "method": "telea",
+    "total_images": 12360,
+    "clean_accuracy": 0.9940938511326861,
+    "patched_accuracy": 0.06941747572815533,
+    "restored_accuracy": 0.75,
+    "attack_success_before": 0.9275080906148867,
+    "attack_success_after": 0.001051779935275081,
+    "successful_attacks": 11464,
+    "recovered_from_attack": 8390,
+    "still_fooled": 13,
+    "new_error_after_restoration": 3061,
+    "recovery_rate": 0.7318562456385206,
+    "still_fooled_rate": 0.0011339846475924634,
+    "new_error_rate": 0.26700976971388696
+  },
+  {
+    "method": "ns",
+    "total_images": 12360,
+    "clean_accuracy": 0.9940938511326861,
+    "patched_accuracy": 0.07006472491909385,
+    "restored_accuracy": 0.7470064724919094,
+    "attack_success_before": 0.9268608414239482,
+    "attack_success_after": 0.0005663430420711974,
+    "successful_attacks": 11456,
+    "recovered_from_attack": 8351,
+    "still_fooled": 7,
+    "new_error_after_restoration": 3098,
+    "recovery_rate": 0.7289629888268156,
+    "still_fooled_rate": 0.0006110335195530726,
+    "new_error_rate": 0.2704259776536313
+  },
+  {
+    "method": "mean_fill",
+    "total_images": 12360,
+    "clean_accuracy": 0.9940938511326861,
+    "patched_accuracy": 0.07144012944983819,
+    "restored_accuracy": 0.5910194174757282,
+    "attack_success_before": 0.9259708737864077,
+    "attack_success_after": 0.0025889967637540453,
+    "successful_attacks": 11445,
+    "recovered_from_attack": 6419,
+    "still_fooled": 32,
+    "new_error_after_restoration": 4994,
+    "recovery_rate": 0.5608562691131499,
+    "still_fooled_rate": 0.002795980777632154,
+    "new_error_rate": 0.436347750109218
+  }
+]

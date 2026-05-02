@@ -1,0 +1,66 @@
+[
+  {
+    "successful_attacks": 137,
+    "recovery": 0.6788321167883211,
+    "still_fooled": 0.0,
+    "new_error": 0.32116788321167883,
+    "method": "telea",
+    "dilation_px": 5
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.5985401459854015,
+    "still_fooled": 0.0,
+    "new_error": 0.40145985401459855,
+    "method": "telea",
+    "dilation_px": 10
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.49635036496350365,
+    "still_fooled": 0.0072992700729927005,
+    "new_error": 0.49635036496350365,
+    "method": "telea",
+    "dilation_px": 15
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.40145985401459855,
+    "still_fooled": 0.0,
+    "new_error": 0.5985401459854015,
+    "method": "telea",
+    "dilation_px": 20
+  },
+  {
+    "successful_attacks": 140,
+    "recovery": 0.5428571428571428,
+    "still_fooled": 0.04285714285714286,
+    "new_error": 0.4142857142857143,
+    "method": "diffusion",
+    "dilation_px": 5
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.4306569343065693,
+    "still_fooled": 0.10218978102189781,
+    "new_error": 0.46715328467153283,
+    "method": "diffusion",
+    "dilation_px": 10
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.36496350364963503,
+    "still_fooled": 0.15328467153284672,
+    "new_error": 0.48175182481751827,
+    "method": "diffusion",
+    "dilation_px": 15
+  },
+  {
+    "successful_attacks": 137,
+    "recovery": 0.31386861313868614,
+    "still_fooled": 0.22627737226277372,
+    "new_error": 0.45985401459854014,
+    "method": "diffusion",
+    "dilation_px": 20
+  }
+]

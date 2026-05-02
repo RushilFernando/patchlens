@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Datasets and large binaries (download separately)
+data/
+models/
+lora_weights/
+
+# Generated visualizations and intermediate output
+viz_examples/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+*.bak
+*.tmp
+*.log
+*.pkl
